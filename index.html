@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | 3-column preview card component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      body {
+        background-color: white;
+        width: 600px;
+        height: 600px;
+        margin-left: 430px;
+        margin-top: 300px;
+      }
+      .container {
+        display: flex;
+        height: 350px;
+      }
+      .part1 {
+        background-color: hsl(31, 77%, 52%);
+        border-radius: 10px 0px 0px 10px;
+        padding: 20px;
+        color: white;
+      }
+      .part2 {
+        background-color: hsl(184, 100%, 22%);
+        padding: 20px;
+        color: white;
+      }
+      .part3 {
+        background-color: hsl(179, 100%, 13%);
+
+        padding: 20px;
+        color: white;
+      }
+      .button {
+        cursor: pointer;
+        border-radius: 20px;
+        border: 1px solid white;
+        background-color: transparent;
+        color: white;
+        height: 40px;
+        width: 110px;
+      }
+      .now {
+        margin-top: 12px;
+      }
+      .type {
+        font-size: 12px;
+        font-size: 14px;
+        color: #dcdcdc;
+      }
+      @media (max-width: 500px) {
+        .container {
+          display: flex;
+          flex-direction: column;
+          height: 350px;
+        }
+      }
+    </style>
+    <div class="container">
+      <div class="part1">
+        <div class="now">
+          <img src="images/icon-sedans.svg" />
+          <h2>Sedans</h2>
+          <p class="type">
+            Choose a sedan for its affordability and excellent fuel economy.
+            Ideal for cruising in the city or on your next road trip
+          </p>
+        </div>
+        <button class="button">Learn More</button>
+      </div>
+      <div class="part2">
+        <div class="now">
+          <img src="images/icon-suvs.svg" />
+          <h2>SUVS</h2>
+          <p class="type">
+            Take an SUV for its spacious intrior,power , and
+            versatility.>Perfect for your next famaily vacations and off-road
+            adventures
+          </p>
+        </div>
+        <button class="button">Learn More</button>
+      </div>
+      <div class="part3">
+        <div class="now">
+          <img src="images/icon-luxury.svg" />
+          <h2>lUXURY</h2>
+          <p class="type">
+            Cruise in the best car braands without the bloated prices. Enjoy the
+            enhanced comfort of a luxury rental and arribve in style
+          </p>
+        </div>
+        <button class="button">Learn More</button>
+      </div>
+    </div>
+  </head>
+  <body></body>
+</html>
